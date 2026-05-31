@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Fady 👋
 
-<!--
-**Fady-Gamil05/Fady-Gamil05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student at the University of Leeds, graduating July 2027.
+I build full-stack web apps, IoT systems, and enjoy low-level systems programming.
+Currently seeking internship.
 
-Here are some ideas to get you started:
+##  Tech Stack
+Python · Kotlin · Java · C · HTML · CSS · SQLite · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projects
+- **SkyPulse** — Full-stack airline booking system (Kotlin · Ktor · SQLite)
+- **Smart Plant Monitor** — IoT sensor network with real-time GUI (Python · Micro:bit)
+- **Wind Load Simulation** — CFD structural analysis using ANSYS
+- **Wordle** — Java recreation of the word game
+- **xv6 Shell** — Unix shell extension in C
+
+##  Get in Touch
+- Email: fadyosama321@gmail.com
+- LinkedIn: linkedin.com/in/fady-gamil-5081b7269
